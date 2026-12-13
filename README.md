@@ -1,6 +1,6 @@
 # Гайд по устройству компьютера.
 
-Тема: computer structure (устройство компьютера).
+Тема: устройство компьютера.
 
 
 
@@ -12,7 +12,7 @@
 
 
 
-Список файлов: .gitignore, README.md, glossary.md, examples.md, sources.md
+Список файлов: .gitignore, README.md, glossary.md, examples.md, sources.md, questions.md
 
 
 
@@ -21,10 +21,11 @@
 1. В файле glossary.md находятся основные термины устройства компьютера.
 2. В файле examples.md находятся примеры заданий с ответами и подробным пояснением.
 3. В файле sources.md находятся URL-ссылки на источники.
+4. В файле questions.md находятся 10 вопросов для самопроверки
 
 
 
 ## Самопроверка
 
-См. [questions.md](questions.md) — 5 вопросов с ответами.
+См. [questions.md](questions.md) — 10 вопросов с подробными пояснениями.
 
